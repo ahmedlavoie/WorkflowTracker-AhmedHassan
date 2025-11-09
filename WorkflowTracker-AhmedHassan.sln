@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkflowTracker-AhmedHassan", "WorkflowTracker-AhmedHassan\WorkflowTracker-AhmedHassan.csproj", "{4FAE3D11-9E6E-4109-894E-E0B4196C32D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FAE3D11-9E6E-4109-894E-E0B4196C32D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FAE3D11-9E6E-4109-894E-E0B4196C32D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FAE3D11-9E6E-4109-894E-E0B4196C32D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FAE3D11-9E6E-4109-894E-E0B4196C32D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65196D4C-14E8-40A9-B780-89F0FE397414}
+	EndGlobalSection
+EndGlobal

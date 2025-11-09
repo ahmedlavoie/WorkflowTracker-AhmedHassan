@@ -1,0 +1,6 @@
+@WorkflowTracker_AhmedHassan_HostAddress = http://localhost:5114
+
+GET {{WorkflowTracker_AhmedHassan_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
